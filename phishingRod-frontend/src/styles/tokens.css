@@ -1,0 +1,68 @@
+/* ============================================================
+   TOKENS — mirrors docs/frontend_docs/design-system.html
+   The single source of truth for color, type, spacing, radius,
+   shadow and motion. Everything else references these vars only.
+   ============================================================ */
+:root {
+  /* ---- surfaces & ink ---- */
+  --bg:            #eeece7;
+  --surface:       #ffffff;
+  --surface-alt:   #f4f2ee;
+  --surface-sunk:  #e8e5de;
+  --text:          #16181c;
+  --muted:         #6b7280;
+  --muted-2:       #9a9488;
+  --border:        rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.14);
+  --track:         #eee9e2;
+
+  /* ---- semantic: the verdict language ---- */
+  --red:        oklch(60% 0.19 27);
+  --red-tint:   oklch(95% 0.03 27);
+  --red-text:   oklch(45% 0.19 27);
+
+  --amber:      oklch(72% 0.16 80);
+  --amber-tint: oklch(95% 0.03 80);
+  --amber-text: oklch(50% 0.16 80);
+
+  --green:      oklch(62% 0.14 150);
+  --green-tint: oklch(95% 0.03 150);
+  --green-text: oklch(40% 0.14 150);
+
+  /* neutral-info: queued / processing — never reads as a verdict */
+  --blue:       oklch(58% 0.12 250);
+  --blue-tint:  oklch(95% 0.02 250);
+  --blue-text:  oklch(42% 0.12 250);
+
+  /* ---- type ---- */
+  --font-display: "Sora", sans-serif;
+  --font-ui:      system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono:    ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* ---- radius ---- */
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-pill: 999px;
+
+  /* ---- shadow ---- */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+  /* ---- spacing scale (4px base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ---- motion ---- */
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+}
